@@ -636,7 +636,7 @@ document.getElementById("comprar").addEventListener("click", () => {
     }
 
     mensajeCompra.textContent =
-        "¡Gracias por visitar Glow Beauty! Esta es una demostración escolar; la compra no se ha realizado.";
+        "¡Gracias por visitar Glow Beauty! Su compra se a realizado con exito";
 
 });
 
